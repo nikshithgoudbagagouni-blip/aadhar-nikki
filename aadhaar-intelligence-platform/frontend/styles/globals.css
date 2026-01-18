@@ -1,0 +1,77 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+:root {
+  --color-cyber-blue: #0066CC;
+  --color-cyber-dark: #0A0E27;
+  --color-cyber-light: #F5F7FF;
+  --color-security-green: #00D084;
+  --color-alert-red: #FF3B30;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  @apply bg-cyber-dark text-white font-sans;
+}
+
+/* Animation for data streams */
+@keyframes dataFlow {
+  0%, 100% {
+    opacity: 0.5;
+    transform: translateY(0px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(0, 102, 204, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(0, 102, 204, 0.8);
+  }
+}
+
+.cyber-button {
+  @apply px-4 py-2 bg-cyber-blue text-white rounded-lg font-semibold transition-all duration-300 hover:bg-blue-700 hover:shadow-lg active:scale-95;
+}
+
+.cyber-card {
+  @apply bg-gradient-to-br from-cyber-dark to-blue-900 border border-cyber-blue border-opacity-30 rounded-lg p-6 shadow-lg hover:shadow-xl transition-shadow;
+}
+
+.cyber-input {
+  @apply w-full px-4 py-2 bg-cyber-dark border border-cyber-blue border-opacity-50 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-cyber-blue focus:shadow-lg transition-all;
+}
+
+.cyber-badge {
+  @apply inline-block px-3 py-1 bg-security-green bg-opacity-20 text-security-green rounded-full text-xs font-semibold;
+}
+
+.cyber-alert {
+  @apply px-4 py-3 bg-alert-red bg-opacity-10 border border-alert-red border-opacity-50 rounded-lg text-alert-red;
+}
+
+/* Loading animation */
+.spinner {
+  @apply inline-block w-4 h-4 border-2 border-cyber-light border-t-cyber-blue rounded-full animate-spin;
+}
+
+/* Data stream animation */
+.data-stream {
+  animation: dataFlow 2s ease-in-out infinite;
+}
+
+/* Glow effect */
+.glow-effect {
+  animation: glow 2s ease-in-out infinite;
+}

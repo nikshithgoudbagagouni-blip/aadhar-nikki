@@ -1,0 +1,28 @@
+{
+  "name": "aadhaar-intelligence-platform",
+  "version": "1.0.0",
+  "description": "Aadhaar Intelligence & Security Blueprint System - Enterprise Grade Digital Identity Platform",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "infrastructure"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "start": "npm run start --workspaces"
+  },
+  "keywords": [
+    "aadhaar",
+    "digital-identity",
+    "security",
+    "blockchain",
+    "ai",
+    "fraud-detection",
+    "zero-trust"
+  ],
+  "author": "Aadhaar Intelligence Team",
+  "license": "MIT"
+}
